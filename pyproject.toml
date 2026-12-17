@@ -32,10 +32,10 @@ ignore = [
   "CPY",  # flake8-copyright (CPY)
   "RET",  # flake8-return (RET)
   "missing-trailing-comma",
-  "function-call-in-default-argument",
+  "function-call-in-parameter-default",
   "builtin-import-shadowing",
-  "boolean-type-hint-positional-argument",
-  "boolean-default-value-positional-argument",
+  "boolean-annotated-positional-parameter",
+  "boolean-positional-parameter-default",
 ]
 
 [tool.ruff.lint.pydocstyle]
