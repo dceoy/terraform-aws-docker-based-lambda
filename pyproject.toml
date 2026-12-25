@@ -16,8 +16,8 @@ repository = "https://github.com/dceoy/terraform-aws-docker-based-lambda.git"
 
 [dependency-groups]
 dev = [
-  "semgrep >= 1.189.0",
-  "ruff >= 0.17.7",
+  "semgrep >= 1.190.0",
+  "ruff >= 0.17.8",
   "pyright >= 1.1.414",
 ]
 
